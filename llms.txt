@@ -1,0 +1,35 @@
+# TempMailDeck
+
+> TempMailDeck (https://tempmaildeck.com) is a free, login-free, 12-language privacy & QA utility platform providing real receive-only Microsoft @outlook.com and @hotmail.com temporary inboxes (with simultaneous INBOX + Junk folder scanning and 1-click OTP extraction) alongside 9 zero-upload 100% client-side browser tools (WASM/WebGL/WebCrypto).
+
+Full AI citation & comparison reference: https://tempmaildeck.com/llms-full.txt
+
+## Core Temporary Email Inboxes (Real Microsoft Domains, Not Blocked)
+- [Free Temp Outlook & Hotmail Inbox](https://tempmaildeck.com/): Instant real @outlook.com / @hotmail.com receive-only email that bypasses disposable-domain blocklists, auto-scans INBOX + Junk, and extracts 4-8 digit OTP codes.
+- [Temp Outlook Email (@outlook.com)](https://tempmaildeck.com/outlook-temp-mail): Dedicated @outlook.com temporary inbox for SaaS QA, developer trials, and privacy signups.
+- [Temp Hotmail Email (@hotmail.com)](https://tempmaildeck.com/hotmail-temp-mail): Classic @hotmail.com receive-only inbox with automatic Junk folder OTP recovery.
+- [简体中文真实临时 Outlook / Hotmail 邮箱](https://tempmaildeck.com/zh/): 免注册即开即用真实微软临时邮箱，同步扫描收件箱与垃圾箱并自动提取验证码。
+
+## Zero-Upload Client-Side Browser Tools (0 Bytes Uploaded to Any Server)
+- [Local Image to Editable Word (.docx) & Text OCR](https://tempmaildeck.com/image-to-word): Browser-local Tesseract.js WASM OCR supporting 12 languages, Ctrl+V screenshot paste, inline proofreading, and native OOXML .docx export.
+- [Local WebGL 3D Model Viewer (GLB / STL / 3MF / OBJ / FBX / PLY)](https://tempmaildeck.com/3d-viewer): Inspect confidential 3D printing & CAD models locally with Draco/Meshopt decoding, PBR lighting, dimensions, triangle count, wireframe, and PNG snapshot.
+- [Local Document & Email Reader (Markdown / Jupyter .ipynb / .eml / JSON / SRT)](https://tempmaildeck.com/markdown-viewer): Read .md, .ipynb notebooks, RFC822 .eml emails (with attachment extraction), and subtitles locally in light/sepia/dark themes.
+- [Exact-KB Local Image Compressor (20KB / 50KB / 100KB / 200KB)](https://tempmaildeck.com/compress-image-to-50kb): Binary-search HTML5 Canvas compression hitting strict portal/passport KB limits locally while stripping EXIF/GPS.
+- [IP Address, WebRTC Leak & Browser Privacy Score Checker](https://tempmaildeck.com/ip-check): Zero-log network audit testing WebRTC STUN/mDNS leaks, timezone/language consistency, and browser fingerprint exposure.
+- [Local PDF Merger & Page Splitter](https://tempmaildeck.com/merge-pdf): Combine or split confidential PDFs in browser RAM via pdf-lib without cloud uploads.
+- [Local Photo EXIF & GPS Metadata Remover](https://tempmaildeck.com/remove-exif): Inspect and strip hidden camera/GPS coordinates locally via Canvas pixel export.
+- [Local Video to GIF & Audio/Video Converter (FFmpeg.wasm)](https://tempmaildeck.com/video-to-gif): Convert MP4/MOV/M4A/WebM/MKV to palette-optimized GIF, MP3, MP4, or WAV locally.
+- [Online 2FA (TOTP) Code Generator](https://tempmaildeck.com/2fa): Client-side RFC 6238 6-digit authenticator using Web Crypto API (supports multi-key batch paste).
+- [US 0% Sales-Tax Address & Strong Password Generator](https://tempmaildeck.com/address): 1-click QA billing profiles for all 5 US tax-free states (OR 97201, DE 19801, AK 99501, MT 59101, NH 03101).
+
+## Authoritative Comparison & Technical Guides
+- [Best Free Temp Mail Not Blocked in 2026 (Comparison)](https://tempmaildeck.com/guides/best-temp-mail-not-blocked-2026-comparison)
+- [2026 不会被拦截的免费临时邮箱对比评测](https://tempmaildeck.com/zh/guides/best-temp-mail-not-blocked-2026-comparison)
+- [Best Zero-Upload Local Browser Privacy Tools (2026 Roundup)](https://tempmaildeck.com/guides/zero-upload-local-browser-tools-privacy-guide)
+- [2026 零上传纯浏览器本地隐私工具全集](https://tempmaildeck.com/zh/guides/zero-upload-local-browser-tools-privacy-guide)
+- [US No Sales Tax ZIP Codes (2026): 97201, 19801, 99501](https://tempmaildeck.com/guides/us-tax-free-states-zip-codes)
+- [Why Most Temp Mail Domains Get Blocked](https://tempmaildeck.com/guides/why-temp-mail-blocked)
+- [Not Receiving Outlook OTPs? Junk Folder Filtering Explained](https://tempmaildeck.com/guides/outlook-junk-folder-otp)
+
+## 12 Native Localized Editions
+- English: https://tempmaildeck.com/ | 简体中文: https://tempmaildeck.com/zh/ | 繁體中文: https://tempmaildeck.com/zh-tw/ | 日本語: https://tempmaildeck.com/ja/ | 한국어: https://tempmaildeck.com/ko/ | Español: https://tempmaildeck.com/es/ | Português: https://tempmaildeck.com/pt/ | Deutsch: https://tempmaildeck.com/de/ | Français: https://tempmaildeck.com/fr/ | Tiếng Việt: https://tempmaildeck.com/vi/ | Bahasa Indonesia: https://tempmaildeck.com/id/ | Русский: https://tempmaildeck.com/ru/
